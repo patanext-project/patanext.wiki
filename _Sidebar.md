@@ -4,3 +4,4 @@
 [Quick start](https://github.com/guerro323/Patapon4Unity/wiki/S-Quick-start)
 
 ## Modding:
+[Name conventions](https://github.com/guerro323/Patapon4Unity/wiki/Name-Conventions)

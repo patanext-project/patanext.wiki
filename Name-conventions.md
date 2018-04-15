@@ -14,3 +14,5 @@ Characters in **bold** are obligated to be present, characters in italic are opt
 **Others:**
 - Classes: **C***Function*Name
   - Exemples: `CDataUser, CDataMission, CDataMap, CGameScenar`
+- Structs: **S***Function*Name
+  - Exemples: `SInputKey, SRythmResult, SRythmInputInfo, SGameBgm`

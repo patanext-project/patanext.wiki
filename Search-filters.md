@@ -5,5 +5,5 @@ If your search field is a type of `None, Only, Except`, you can just the int fie
 ```
 -1: Except
 0: None
-1: Only
++1: Only
 ```

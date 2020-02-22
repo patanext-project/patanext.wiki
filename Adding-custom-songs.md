@@ -198,11 +198,11 @@ You can now create custom songs for PataNext!
 
 ### 2. Add the sounds!
 - Adding BGM
-  - BGM slices should be put inside the directory `{path}/bgm/`.
+  - BGM slices should be put inside the directory `{path}/bgm/<file>`.
 - For now the game only support loading .ogg, .wav, .mp3/4.
 
 - Adding Commands sounds
-  - Sounds should be put inside the directory `{path}/commands/{key}`
+  - Sounds should be put inside the directory `{path}/commands/{key}/<file>`
   - Where `{key}` is the command identifier (`attack/defend/...`)
 
 ### 3. Make it play!

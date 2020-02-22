@@ -5,3 +5,4 @@
 
 ## Modding:
 [Name conventions](https://github.com/guerro323/Patapon4Unity/wiki/Name-Conventions)
+[Custom Songs](https://github.com/guerro323/Patapon4Unity/wiki/Adding-custom-songs)

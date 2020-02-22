@@ -197,13 +197,13 @@ You can now create custom songs for PataNext!
      - `fever` Sounds used for when the rhythm engine is in fever mode.
 
 ### 2. Add the sounds!
-* Adding BGM
-- BGM slices should be put inside the directory `{path}/bgm/`.
+- Adding BGM
+  - BGM slices should be put inside the directory `{path}/bgm/`.
 - For now the game only support loading .ogg, .wav, .mp3/4.
 
-* Adding Commands sounds
-- Sounds should be put inside the directory `{path}/commands/{key}`
-- Where `{key}` is the command identifier (`attack/defend/...`)
+- Adding Commands sounds
+  - Sounds should be put inside the directory `{path}/commands/{key}`
+  - Where `{key}` is the command identifier (`attack/defend/...`)
 
 ### 3. Make it play!
 * As for now there is no simple way to change the song directly through the game, so you need to modify a file.

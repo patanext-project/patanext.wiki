@@ -38,7 +38,7 @@ If you wish to create an ability for the game (not as a mod), then you must foll
 - Script File `PataNext.CoreAbilities.Server/Descriptions/<Class>/<File (Minus the Ability)>.cs`
 - Data File (optional) `PataNext.CoreAbilities.Mixed/Abilities/<Class Prefix>/<File (Minus the Ability)>.json`
 
-Example video of a simple ability (that move the character): "TODO Put the video link here"
+Example video of a simple ability (that move the character): https://youtu.be/lBx_9vOeBHY
 
 ### Description
 ```cs

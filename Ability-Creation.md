@@ -97,7 +97,7 @@ namespace PataNext.CoreAbilities.Mixed.<Class>
 }
 ```
 ### Script
-```
+```cs
 namespace PataNext.CoreAbilities.Server.<Class>.<Command (optional)>
 {
 	public class <Ability> : ScriptBase<<Ability Provider>>

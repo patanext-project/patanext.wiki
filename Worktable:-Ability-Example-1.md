@@ -293,6 +293,11 @@ if (abilityState.PreviousActivation != state.ActivationVersion)
     GetComponentData<Velocity>(owner).Value.Y = settings.JumpPower;
 ```
 
+Add at the end of the body this.
+```cs
+abilityState.PreviousActivation = state.ActivationVersion;
+```
+
 If you build and run your code, you will see that now the character is jumping properly, but it also move horizontally at the same time!
 You can easily fix that by introducing an `else` statement after you check for the ChargeCommand:
 ```cs

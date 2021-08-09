@@ -63,4 +63,7 @@ ApplicationTracker.Track(this, (SimulationApplication app) => {
 }
 ```
 Modify `MoveNdJump` to whatever your ability `MasterServerId` is.
-If you have a compilation error doing this, it may be possible that your patanext project isn't up to date
+If you have a compilation error doing this, it may be possible that your patanext project isn't up to date.
+
+Run the Unity client to have it render your uberhero.
+If you can't or don't want to run it, then you can use `Console.WriteLine` and friends to check if your ability is working or not.

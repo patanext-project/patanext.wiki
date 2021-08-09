@@ -1,6 +1,10 @@
 # The basis of creating an ability
 
-## 1. Structure of an ability
+Navigation:
+- [(Structure of an Ability)](#Structure-of-an-ability)
+- [(Tutorials)](#Examples-from-scratch-with-the-worktable)
+
+## Structure of an ability
 An ability is divided into two parts in the code:
 * The description.
 * The script.
@@ -39,4 +43,4 @@ Existing abilities that can be used as an example:
 These examples will use the worktable project ([Link](https://docs.google.com/document/d/17uTkQ_0Kdc4aVCv5szweENUWyivKIzvI3pyF0GQ1F3U))
 
 ### Plan
-1. [Creating an ability that move the character, and jump when it's charged](../Worktable:-Ability-Example-1)
+1. [Creating an ability that move the character, and jump when it's charged](/Worktable:-Ability-Example-1)

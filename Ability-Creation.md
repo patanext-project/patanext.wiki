@@ -43,4 +43,4 @@ Existing abilities that can be used as an example:
 These examples will use the worktable project ([Link](https://docs.google.com/document/d/17uTkQ_0Kdc4aVCv5szweENUWyivKIzvI3pyF0GQ1F3U))
 
 ### Plan
-1. [Creating an ability that move the character, and jump when it's charged](/Worktable:-Ability-Example-1)
+1. [Creating an ability that move the character, and jump when it's charged](../wiki/Worktable:-Ability-Example-1)

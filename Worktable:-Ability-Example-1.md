@@ -2,7 +2,7 @@
 This guide goes into a lot of details, you can directly skip straight to the **completed files** if you have enough understanding of how game logic work.
 
 # Ability Example 1
-This example has an old video:  
+This example has an old video (which will be remade):  
 https://www.youtube.com/watch?v=lBx_9vOeBHY  
 It doesn't use the worktable, but instead directly integrate the ability in the game code, but 90% of the content is the same
 

@@ -63,3 +63,4 @@ ApplicationTracker.Track(this, (SimulationApplication app) => {
 }
 ```
 Modify `MoveNdJump` to whatever your ability `MasterServerId` is.
+If you have a compilation error doing this, it may be possible that your patanext project isn't up to date

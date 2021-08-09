@@ -3,7 +3,7 @@
 Navigation:
 - [(Structure of an Ability)](#Structure-of-an-ability)
 - [(Tutorials)](#Examples-from-scratch-with-the-worktable)
-- [(Testing your ability)](#Testing-your-ability)
+- [(Module and testing your ability)](#Testing-your-ability)
 
 ## Structure of an ability
 An ability is divided into two parts in the code:
@@ -47,6 +47,21 @@ These examples will use the worktable project ([Link](https://docs.google.com/do
 1. [Creating an ability that move the character, and jump when it's charged](../wiki/Worktable:-Ability-Example-1)
 
 ## Testing your ability
+### Module
+Your module must include an AbilityDescStorage in its context, add this in your Module body
+```cs
+Storage.Subscribe((_, exteriorStorage) =>
+{
+    var storage = exteriorStorage switch
+    {
+        {} => new StorageCollection {exteriorStorage, DllStorage},
+        null => new StorageCollection {DllStorage}
+    };
+
+    Ctx.BindExisting(new AbilityDescStorage(storage.GetOrCreateDirectoryAsync("Abilities").Result));
+}, true);
+```
+
 ### Worktable
 In your worktable's module, add this code
 ```cs

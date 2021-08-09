@@ -53,18 +53,11 @@ In your worktable's module, add this code
 ApplicationTracker.Track(this, (SimulationApplication app) => {
     // ...
 
-    void SetArmyUnit(int squad, int index, SafeEntityFocus unit) 
+    AddDisposable(new RuntimeTestCoopMission(app.Data.Collection, RuntimeTestCoopMission.UberheroOnlyArmy, (_, _, unit) =>
     {
         unit.AddData<UnitTargetControlTag>();
-        unit.GetBuffer<UnitDefinedAbilities>().Add(new UnitDefinedAbilities("MoveNdJump", AbilitySelection.Horizontal));
-    }
-
-    var coopTest = new RuntimeTestCoopMission(
-        app.Data.Collection, 
-        RuntimeTestCoopMission.UberheroOnlyArmy, SetArmyUnit,
-        new ResPath(ResPath.EType.MasterServer, "st", "pn", new[] { "mission", "debug" })
-    );
-    AddDisposable(coopTest);
+        unit.GetBuffer<UnitDefinedAbilities>().Add(new("MoveNdJump", AbilitySelection.Horizontal));
+    }, new(ResPath.EType.MasterServer, "st", "pn", new[] { "mission", "debug" })));
 
     // ...
 }

@@ -60,7 +60,7 @@ ApplicationTracker.Track(this, (SimulationApplication app) => {
     }
 
     var coopTest = new RuntimeTestCoopMission(
-        wc, 
+        app.Data.Collection, 
         RuntimeTestCoopMission.UberheroOnlyArmy, SetArmyUnit,
         new ResPath(ResPath.EType.MasterServer, "st", "pn", new[] { "mission", "debug" })
     );

@@ -21,6 +21,24 @@ MoveNdJumpScript.cs
 
 ***
 
+## (Optional) Spawning the Provider and Script systems into your module.
+_This step is optional if systems are automatically resolved on your module (see the worktable document that explain that)_
+
+Later once you've created your systems you will need to spawn them,
+Modify your module file to make them spawn:
+```cs
+ApplicationTracker.Track(this, (SimulationApplication app) => {
+    // ...
+
+    AddDisposable(app.Data.Collection.GetOrCreate(wc => new MoveNdJumpAbilityProvider(wc)));
+    AddDisposable(app.Data.Collection.GetOrCreate(wc => new MoveNdJumpScript(wc)));
+});
+```
+
+
+***
+
+
 
 ### Let's start by creating the ability description
 Open `MoveNdJumpAbility.cs`.  
